@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lapse</title>
+  <script src="theme-init.js"></script>
+  <style>
+    :root {
+      --bg: #000000;
+      --text: #ffffff;
+      --muted: #8e8e93;
+      --surface: rgba(255, 255, 255, 0.08);
+      --btn-active: #ffffff;
+      --btn-active-text: #000000;
+    }
+
+    [data-theme="light"] {
+      --bg: #ffffff;
+      --text: #0a0a0a;
+      --muted: #6e6e73;
+      --surface: rgba(0, 0, 0, 0.06);
+      --btn-active: #0a0a0a;
+      --btn-active-text: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      width: 240px;
+      padding: 16px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      user-select: none;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .brand {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text);
+      margin-bottom: 14px;
+    }
+
+    .section + .section {
+      margin-top: 12px;
+    }
+
+    .label {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .segmented {
+      display: flex;
+      gap: 4px;
+      background: var(--surface);
+      padding: 3px;
+      border-radius: 8px;
+    }
+
+    .option-btn {
+      flex: 1;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 6px 0;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .option-btn:hover:not(.active) {
+      color: var(--text);
+    }
+
+    .option-btn.active {
+      background: var(--btn-active);
+      color: var(--btn-active-text);
+      font-weight: 600;
+    }
+
+    .watermark {
+      display: block;
+      margin-top: 14px;
+      text-align: center;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      opacity: 0.55;
+      text-decoration: none;
+      transition: opacity 0.15s ease;
+    }
+
+    .watermark:hover,
+    .watermark:focus-visible {
+      opacity: 0.95;
+    }
+
+    .watermark:focus-visible {
+      outline: 1px solid var(--muted);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="brand">Lapse</div>
+
+  <div class="section">
+    <div class="label">Theme</div>
+    <div class="segmented" data-group="theme">
+      <button type="button" class="option-btn" data-value="system">Auto</button>
+      <button type="button" class="option-btn" data-value="dark">Dark</button>
+      <button type="button" class="option-btn" data-value="light">Light</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="label">View</div>
+    <div class="segmented" data-group="scope">
+      <button type="button" class="option-btn" data-value="year">Year</button>
+      <button type="button" class="option-btn" data-value="month">Month</button>
+      <button type="button" class="option-btn" data-value="day">Day</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="label">Decimals</div>
+    <div class="segmented" data-group="precision">
+      <button type="button" class="option-btn" data-value="0">0</button>
+      <button type="button" class="option-btn" data-value="2">2</button>
+      <button type="button" class="option-btn" data-value="4">4</button>
+    </div>
+  </div>
+
+  <a class="watermark" href="https://github.com/akshdeepsingh7" target="_blank" rel="noopener noreferrer">github.com/akshdeepsingh7</a>
+
+  <script src="popup.js"></script>
+</body>
+</html>
