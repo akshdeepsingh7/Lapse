@@ -9,6 +9,11 @@
 </p>
 
 <p align="center">
+  <a href="https://lapse-docs.pages.dev/"><strong>Read the Docs →</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://lapse-docs.pages.dev/"><img src="https://img.shields.io/badge/Docs-lapse--docs.pages.dev-000000?style=flat-square" alt="Documentation" /></a>
   <img src="https://img.shields.io/badge/Manifest-V3-000000?style=flat-square" alt="Manifest V3" />
   <img src="https://img.shields.io/badge/Version-2.0.0-111111?style=flat-square" alt="Version 2.0.0" />
   <img src="https://img.shields.io/badge/Offline-100%25-222222?style=flat-square" alt="100% Offline" />
@@ -43,6 +48,12 @@
 - **Dynamic Progress Favicon** — The browser tab icon renders a live circular SVG progress ring that updates with your current progress and theme.
 - **Zero Bloat & 100% Offline** — Pure HTML, CSS, and vanilla JavaScript with Manifest V3 (`offline_enabled: true`), no external fonts or scripts, and no network requests.
 - **Accessible** — Includes semantic `role="progressbar"` ARIA attributes, keyboard focus outlines, and `prefers-reduced-motion` support.
+
+---
+
+## Documentation
+
+Full documentation is available at [lapse-docs.pages.dev](https://lapse-docs.pages.dev/).
 
 ---
 
